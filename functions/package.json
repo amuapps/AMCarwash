@@ -1,0 +1,11 @@
+{
+  "name": "amdoorsmeer-functions",
+  "description": "Notifikasi push booking — AM Doorsmeer. Copyright © SRISP 2026",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": "20" },
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^6.0.1"
+  }
+}

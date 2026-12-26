@@ -1,0 +1,24 @@
+{
+  "name": "AM Doorsmeer",
+  "short_name": "AM Doorsmeer",
+  "description": "Aplikasi kasir & manajemen AM Doorsmeer: doorsmeer, bengkel & sparepart, coffee shop — satu kasir.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#3a3531",
+  "theme_color": "#3a3531",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Kasir", "url": "./index.html#kasir", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Cuci Baru", "url": "./index.html#cuci-baru", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Coffee Shop", "url": "./index.html#kopi", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Servis Baru", "url": "./index.html#servis-baru", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
